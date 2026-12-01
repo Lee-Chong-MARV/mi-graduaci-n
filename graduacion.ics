@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invitacion Marcos//Graduacion//ES
+BEGIN:VEVENT
+UID:graduacion-marcos-20261216@invitacion.local
+DTSTAMP:20261129T000000Z
+DTSTART:20261216T140000Z
+SUMMARY:Graduación de Marcos Anthony Reyes Victorio
+LOCATION:Salón de Usos Múltiples\, UNHEVAL\, Av. Universitaria 601-607\, Pillco Marca\, Perú
+DESCRIPTION:Ceremonia de graduación de Ingeniería Industrial.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="Invitación a la graduación de Marcos Anthony Reyes Victorio, Ingeniería Industrial, UNHEVAL.">
+<title>Marcos Reyes | Graduación 2026</title>
+<style>
+:root{
+  --bg:#0d0d0f;
+  --bg-soft:#17171b;
+  --text:#f4f1eb;
+  --muted:#b8b2a7;
+  --gold:#caa45f;
+  --gold-soft:#e4c98d;
+  --line:rgba(202,164,95,.32);
+  --nav-h:72px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,p{margin:0}
+h1,h2,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:normal}
+h1{font-size:clamp(3.1rem,10vw,7rem);line-height:.96;letter-spacing:-.06em}
+h2{font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.04em}
+p{line-height:1.75}
+a,button{font:inherit}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--gold);color:var(--text);background:transparent;padding:13px 24px;text-decoration:none;cursor:pointer;letter-spacing:.12em;font-size:.72rem;text-transform:uppercase;transition:background .35s,color .35s,transform .35s,border-color .35s;backdrop-filter:blur(4px)}
+button:hover,.btn:hover{background:var(--gold);color:#17130b;transform:translateY(-2px)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold-soft);outline-offset:4px}
+.solid{background:linear-gradient(180deg,var(--gold-soft),var(--gold));color:#17130b;border-color:var(--gold-soft);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.small{font-size:.82rem;color:#b9b1a4}
+.muted{color:var(--muted)}
+.eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-soft)}
+.line{width:1px;height:66px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);margin:8px auto;animation:glow 3s ease-in-out infinite}
+.wrap{width:min(880px,100%);margin:auto}
+.stack{display:grid;gap:24px;justify-items:center}
+.hidden{display:none !important}
+.cover{position:fixed;inset:0;z-index:20;background:radial-gradient(ellipse at center,#232326,#070708 78%);display:grid;place-items:center;padding:24px;transition:opacity .9s,visibility .9s,transform .9s;overflow:auto}
+.cover.open{opacity:0;visibility:hidden;pointer-events:none;transform:scale(1.04)}
+.envelope{width:min(78vw,320px);height:190px;position:relative;margin:14px auto;background:#1d1b1a;border:1px solid var(--gold);perspective:800px;box-shadow:0 24px 60px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.04);animation:float 4s ease-in-out infinite}
+.envelope:before,.envelope:after{content:'';position:absolute;left:16px;right:16px;height:14px;background:radial-gradient(circle at center,var(--gold-soft) 0 1.5px,transparent 2px) center/18px 18px repeat-x;opacity:.55}
+.envelope:before{top:12px}.envelope:after{bottom:12px}
+.envelope .tribal-l,.envelope .tribal-r{position:absolute;top:24px;bottom:24px;width:16px;background:radial-gradient(circle at center,var(--gold-soft) 0 1.5px,transparent 2px) center/18px 18px repeat-y;opacity:.5}
+.envelope .tribal-l{left:12px}.envelope .tribal-r{right:12px}
+.envelope .orn{position:absolute;inset:0;display:grid;place-items:center;color:rgba(228,201,141,.8);font:26px Georgia,serif;letter-spacing:.3em;pointer-events:none}
+.flap{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 63%);background:linear-gradient(160deg,#5f5242,#241d17);transform-origin:top;transition:transform .65s}
+.opening .flap{transform:rotateX(175deg)}
+.seal{position:absolute;top:49%;left:50%;transform:translate(-50%,-10%);width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f6e2b2,var(--gold));color:#191919;font:1.1rem Georgia;box-shadow:0 3px 15px #0008,border-box}
+.music{position:fixed;bottom:18px;right:18px;z-index:15;border-radius:50%;width:50px;height:50px;padding:0;background:#18181a;color:var(--gold-soft);letter-spacing:0;font-size:1.2rem}
+.scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-soft));width:100%;transform:scaleX(0);transform-origin:left;z-index:16;pointer-events:none}
+main{position:relative}
+section{position:relative;min-height:82svh;display:grid;align-items:center;padding:104px 24px calc(104px + var(--nav-h));border-top:1px solid rgba(255,255,255,.04);overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 35%,#1c1c20 0%,#101012 68%,#0d0d0f 100%)}
+section::before,section::after{content:'';position:absolute;left:24px;right:24px;height:22px;pointer-events:none;opacity:.9}
+section::before{top:16px;border-top:1px solid var(--line);background:
+  radial-gradient(circle at center,var(--gold-soft) 0 1.5px,transparent 2px) center/18px 18px repeat-x}
+section::after{bottom:16px;border-bottom:1px solid var(--line);background:
+  radial-gradient(circle at center,var(--gold-soft) 0 1.5px,transparent 2px) center/18px 18px repeat-x}
+.section-flourish{position:absolute;left:50%;transform:translateX(-50%);width:140px;height:34px;color:var(--gold-soft);display:grid;place-items:center;letter-spacing:.3em;opacity:.88;pointer-events:none}
+.section-flourish.top{top:7px}.section-flourish.bottom{bottom:7px}
+.section-flourish::before{content:'✦ ❦ ✦';font-family:Georgia,serif;font-size:18px;white-space:nowrap}
+.hero{min-height:100svh;padding-bottom:calc(104px + var(--nav-h));background:#0b0b0c}
+.hero-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.08) translateY(var(--parallax,0px));filter:grayscale(1);opacity:.56}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#090909dd 0%,#090909bf 28%,transparent 78%),linear-gradient(0deg,#0d0d0f 0%,transparent 45%,#0008 100%)}
+.hero .wrap{position:relative;z-index:1;text-shadow:0 2px 18px rgba(0,0,0,.6);gap:18px}
+.year{font-size:clamp(4.8rem,23vw,13rem);font-family:Georgia,serif;color:#ffffff0a;position:absolute;bottom:2%;left:50%;transform:translateX(-50%);pointer-events:none}
+.date{display:flex;align-items:center;gap:20px;justify-content:center}.date strong{font:5rem Georgia}.date span{font-size:.8rem;letter-spacing:.16em;line-height:1.8;text-align:left}
+.count{display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:560px;gap:10px}.count div{padding:18px 2px;border:1px solid rgba(202,164,95,.45);background:rgba(255,255,255,.02);transition:background .4s,border-color .4s,transform .4s}.count div:hover{background:rgba(202,164,95,.12);border-color:var(--gold-soft);transform:translateY(-2px)}.count strong{display:block;font:clamp(1.7rem,6vw,3rem) Georgia}.count span{font-size:.62rem;letter-spacing:.12em;color:#d4c8b2;text-transform:uppercase}
+.venue{font-size:1.15rem}
+.quote{font:italic clamp(1.35rem,3.7vw,2.15rem)/1.6 Georgia;max-width:900px;text-wrap:balance}
+.foot{font-size:.72rem;letter-spacing:.15em;color:#aa9d86;padding:35px 20px}
+.motion-ready .motion-item{opacity:0;transform:translate3d(0,45px,0);filter:blur(5px);transition:opacity .85s ease,transform 1.05s cubic-bezier(.2,.75,.2,1),filter .85s ease;transition-delay:var(--delay,0ms)}
+.motion-ready .motion-item.arrived{opacity:1;transform:none;filter:none}
+.motion-ready .motion-item.from-left{transform:translate3d(-48px,22px,0)}
+.motion-ready .motion-item.from-right{transform:translate3d(48px,22px,0)}
+.nav-controls{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:14;display:flex;align-items:center;gap:10px;padding:10px;border:1px solid rgba(202,164,95,.48);background:rgba(10,10,12,.78);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 14px 32px rgba(0,0,0,.32)}
+.nav-controls.hidden{display:none !important}
+.nav-btn{min-height:46px;padding:0 18px;border-radius:999px;background:transparent}
+.nav-btn[disabled]{opacity:.45;cursor:not-allowed;transform:none!important}
+.nav-status{min-width:72px;font-size:.76rem;letter-spacing:.18em;color:var(--gold-soft);text-transform:uppercase}
+.links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes glow{50%{opacity:.62}}
+@media(min-width:800px){
+  .hero-photo img{object-fit:contain;object-position:85% center}
+  .hero-photo::after{background:linear-gradient(90deg,#101010 10%,#101010dc 34%,transparent 80%),linear-gradient(0deg,#101010,transparent 38%)}
+  .hero .wrap{margin-left:6%;width:48%;padding-top:0}
+  .year{left:72%}
+}
+@media(max-width:640px){
+  section{padding:90px 20px calc(90px + var(--nav-h))}
+  .date{gap:14px}.date strong{font-size:4rem}
+  .nav-controls{bottom:12px;width:calc(100% - 24px);justify-content:center}
+  .nav-status{min-width:60px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .motion-ready .motion-item{opacity:1!important;transform:none!important;filter:none!important}
+  .hero-photo img{transform:none!important}
+}
+
+/* V5: navegación por escenas y símbolos editoriales */
+html.invitation-open{scroll-snap-type:y proximity;scroll-padding-top:0}
+main section{scroll-snap-align:start;scroll-snap-stop:normal;min-height:100svh;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+footer{scroll-snap-align:end;padding-bottom:110px}
+.scene-icon{width:58px;height:58px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--gold-soft);background:rgba(12,12,14,.52);box-shadow:0 0 26px #caa45f12;position:relative}
+.scene-icon svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.scene-icon:after{content:'';position:absolute;inset:-6px;border:1px solid #caa45f30;border-radius:50%}
+.motion-ready .scene-icon.arrived{animation:icon-in .9s ease both}
+@keyframes icon-in{from{opacity:0;scale:.78}to{opacity:1;scale:1}}
+.motion-ready .motion-item.arrived{transform:none}
+.nav-controls{bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100% - 24px)}
+.nav-status{font-variant-numeric:tabular-nums;white-space:nowrap}
+.music{bottom:calc(94px + env(safe-area-inset-bottom));right:14px}
+@media(max-width:640px){.nav-controls{width:max-content;gap:6px;padding:7px}.nav-btn{padding:0 12px;font-size:.66rem}.nav-status{min-width:44px;font-size:.65rem}main section{padding-top:75px;padding-bottom:110px}.hero .wrap{padding-top:0}.scene-icon{width:48px;height:48px}.scene-icon svg{width:25px;height:25px}}
+@media(prefers-reduced-motion:reduce){html.invitation-open{scroll-snap-type:none}.motion-ready .scene-icon.arrived{animation:none}}
+
+/* V6: legibilidad móvil y dedicatoria */
+#nextSection:not(:disabled){background:linear-gradient(135deg,#efd79b,#caa45f);color:#17130b;font-weight:700;border-color:#efd79b}#nextSection:disabled{color:#d5c5a5;background:#26231e}#prevSection{color:#f4e7c9}.nav-controls{background:#111113ee}.guest-card{width:min(100%,480px);padding:20px 24px;border:1px solid #b99a60;background:linear-gradient(135deg,#211e19,#101012);position:relative;box-shadow:0 10px 35px #0005}.guest-card:before{content:'✦';position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#171619;padding:0 12px;color:#e4c98d}.guest-card h2{font-size:clamp(1.7rem,5vw,2.8rem);margin:12px 0;overflow-wrap:anywhere}.guest-card p{font-family:Georgia,serif;font-style:italic;color:#e1d8c9;white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem}.cover .stack{max-width:560px;width:100%;gap:18px;padding:16px 0}.cover .guest-card{margin:4px 0}.cover .envelope{flex-shrink:0}.cover:has(.guest-card:not(.hidden)) .envelope{height:150px}.cover:has(.guest-card:not(.hidden)) .stack>h2{font-size:clamp(1.8rem,5vw,2.6rem)}
+@media(max-width:799px){.hero{padding:0 20px 115px;min-height:100svh;display:flex;align-items:flex-end;flex-direction:column;justify-content:flex-end}.hero-photo{inset:0 0 auto;height:clamp(360px,65svh,630px)}.hero-photo img{opacity:1;object-fit:cover;object-position:50% 12%;transform:translateY(var(--parallax,0px));filter:grayscale(1) brightness(1.18)}.hero-photo:after{background:linear-gradient(180deg,#0001 0%,transparent 35%,#0d0d0f44 58%,#0d0d0f 100%)}.hero .wrap{margin:clamp(245px,43svh,440px) auto 0;padding:0;gap:12px}.hero .line{height:18px}.hero h1{font-size:clamp(2.8rem,10vw,4.5rem)}.hero .scene-icon{display:none}.hero .year{display:none}.hero .eyebrow{line-height:1.6}.hero .wrap p{font-size:.9rem}.music{bottom:calc(86px + env(safe-area-inset-bottom));right:12px}.nav-controls{bottom:max(12px,env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 16px)}.cover{padding:16px;display:block}.cover .stack{margin:auto;min-height:100%;align-content:center}.cover .envelope{height:140px;width:min(70vw,280px)}.cover:has(.guest-card:not(.hidden)) .envelope{height:115px}.guest-card{padding:16px}.cover .stack{gap:14px}.cover .guest-card p{font-size:.95rem}}
+</style>
+</head>
+<body>
+<div class="cover" id="cover">
+  <div class="stack">
+    <div class="eyebrow">Una invitación especial · 2026</div>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="tribal-l"></div><div class="tribal-r"></div><div class="orn">✦ ❦ ✦</div>
+      <div class="flap"></div>
+      <div class="seal">MR</div>
+    </div>
+    <div id="guestCover" class="guest-card hidden"><div class="eyebrow">Preparada especialmente para</div><h2 id="guestName"></h2><p id="guestMessage"></p></div>
+    <h2>Un nuevo capítulo.</h2>
+    <p class="muted">Hay momentos que merecen ser compartidos.</p>
+    <button class="solid" id="open">Abrir invitación</button>
+    <span class="small">Incluye música instrumental · puedes silenciarla</span>
+  </div>
+</div>
+<main id="main" inert>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <section class="hero" data-title="Inicio">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="hero-photo" aria-hidden="true"><img src="foto.jpg" alt=""></div>
+    <div class="year" aria-hidden="true">2026</div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg></div>
+      <div class="eyebrow">Ceremonia de graduación / 2026</div>
+      <div class="line"></div>
+      <h1>Marcos<br>Anthony</h1>
+      <div class="serif" style="font-size:clamp(1.3rem,4vw,2rem);letter-spacing:.05em">Reyes Victorio</div>
+      <div class="eyebrow">Ingeniería Industrial</div>
+      <p class="muted">Universidad Nacional Hermilio Valdizán</p>
+      <div class="line"></div>
+      <a href="#historia" class="btn">Descubre la invitación ↓</a>
+    </div>
+  </section>
+  <section id="historia" data-title="Historia">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21V10M12 14C4 14 3 9 3 5c6 0 9 3 9 9M12 10c0-5 4-7 9-7 0 5-3 7-9 7"/></svg></div>
+      <div class="eyebrow">01 / El comienzo de algo nuevo</div>
+      <h2>¿Qué harías si no tuvieras miedo?</h2>
+      <p id="guestInside" class="serif hidden" style="font-size:1.5rem;overflow-wrap:anywhere"></p>
+      <p class="quote">«Yo sería un poeta, hubiera estudiado electricidad para solventarme mientras escribiría de mis pesadillas y del amor no correspondido... O quizá sería Ingeniero Industrial. ¿Qué serías tú?»</p>
+      <p class="muted">Hoy culmina una etapa importante de mi vida y comienza una nueva. Me encantaría compartir contigo la alegría de este logro.</p>
+    </div>
+  </section>
+  <section data-title="Cuenta regresiva">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2M9 2h6"/></svg></div>
+      <div class="eyebrow">02 / El gran día</div>
+      <h2>Nos vemos pronto.</h2>
+      <div class="date"><strong>16</strong><span>DICIEMBRE<br>MIÉRCOLES<br>2026</span></div>
+      <div class="count" aria-label="Cuenta regresiva"><div><strong id="days">—</strong><span>Días</span></div><div><strong id="hours">—</strong><span>Horas</span></div><div><strong id="minutes">—</strong><span>Minutos</span></div><div><strong id="seconds">—</strong><span>Segundos</span></div></div>
+      <p id="countmsg" class="muted">Cada segundo nos acerca a este gran momento.</p>
+      <a class="btn" href="graduacion.ics" download>Guardar en mi calendario</a>
+    </div>
+  </section>
+  <section data-title="Ceremonia">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+      <div class="eyebrow">03 / El encuentro</div>
+      <h2>La ceremonia.</h2>
+      <p class="serif" style="font-size:2rem">9:00 a. m.</p>
+      <p class="venue">Salón de Usos Múltiples<br>Universidad Nacional Hermilio Valdizán</p>
+      <p class="muted">Av. Universitaria N° 601-607<br>Pillco Marca 10003, Huánuco, Perú</p>
+      <a class="btn solid" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Universidad+Nacional+Hermilio+Valdizan+Av+Universitaria+601+607+Pillco+Marca+Huanuco+Peru">Ver ubicación en Google Maps ↗</a>
+    </div>
+  </section>
+  <section class="rsvp" data-title="Presencia">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20S3 14 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 12-9 12z"/></svg></div>
+      <div class="eyebrow">04 / Un momento para compartir</div>
+      <h2>Tu presencia es especial.</h2>
+      <p>Gracias por acompañarme en este camino. Será una alegría celebrar este logro contigo.</p>
+      <button id="rsvp" class="solid hidden">Confirmar asistencia</button>
+      <p id="rsvpnote" class="small">Puedes confirmar tu asistencia directamente con quien te envió esta invitación.</p>
+    </div>
+  </section>
+  <section data-title="Cierre">
+    <div class="section-flourish top"></div><div class="section-flourish bottom"></div>
+    <div class="wrap stack">
+      <div class="scene-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4zM20 2v4M18 4h4"/></svg></div>
+      <div class="eyebrow">El futuro comienza hoy</div>
+      <h2>Gracias por ser parte.</h2>
+      <p class="serif" style="font-size:1.5rem">Marcos Anthony Reyes Victorio</p>
+      <button id="share" class="btn hidden">Compartir invitación</button>
+    </div>
+  </section>
+  <footer class="foot">INGENIERÍA INDUSTRIAL · UNHEVAL · 2026</footer>
+  <div class="nav-controls hidden" id="navControls" aria-label="Navegación entre secciones">
+    <button class="nav-btn" id="prevSection" aria-label="Ir a la sección anterior">← Atrás</button>
+    <div class="nav-status" id="navStatus">1 / 6</div>
+    <button class="nav-btn solid" id="nextSection" aria-label="Ir a la siguiente sección">Siguiente →</button>
+  </div>
+  <button id="music" class="music" aria-label="Silenciar música" title="Silenciar música">♫</button>
+</main>
+<audio id="audio" src="musica.wav" loop preload="none"></audio>
+<script>
+const params=new URLSearchParams(location.search);
+const guest=(params.get('invitado')||'').trim().slice(0,150);
+const message=(params.get('dedicatoria')||'').trim().slice(0,500);
+document.getElementById('guestMessage').textContent=message||'Me encantaría compartir contigo la alegría de este logro tan especial.';
+if(guest){
+  document.getElementById('guestName').textContent=guest;
+  document.getElementById('guestCover').classList.remove('hidden');
+  document.getElementById('guestInside').textContent='Para '+guest+', con especial cariño.';
+  document.getElementById('guestInside').classList.remove('hidden');
+}
+const RSVP_URL='';
+const audio=document.getElementById('audio'), music=document.getElementById('music'), cover=document.getElementById('cover'), main=document.getElementById('main');
+audio.volume=.36;
+let playing=false, opened=false, queued=false;
+function sync(){playing=!audio.paused;music.textContent=playing?'♫':'♪';music.setAttribute('aria-label',playing?'Silenciar música':'Activar música');music.title=music.getAttribute('aria-label')}
+audio.addEventListener('play',sync);audio.addEventListener('pause',sync);
+document.body.style.overflow='hidden';
+document.getElementById('open').onclick=()=>{
+  audio.play().catch(sync);
+  document.getElementById('envelope').classList.add('opening');
+  setTimeout(()=>{
+    cover.classList.add('open');
+    main.inert=false;
+    document.documentElement.classList.add('invitation-open');
+    document.body.style.overflow='';
+    document.getElementById('navControls').classList.remove('hidden');
+    window.scrollTo(0,0);
+    main.querySelector('a').focus({preventScroll:true});
+    opened=true;
+    queueMotion();
+  },650)
+};
+music.onclick=()=>{ if(audio.paused) audio.play().catch(sync); else audio.pause(); };
+const date=new Date('2026-12-16T09:00:00-05:00');
+function tick(){
+  let s=Math.max(0,Math.floor((date-Date.now())/1000));
+  let vals=[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60];
+  ['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));
+  if(s===0) document.getElementById('countmsg').textContent='¡El gran día ha llegado!';
+}
+tick(); setInterval(tick,1000);
+if(RSVP_URL){
+  document.getElementById('rsvp').classList.remove('hidden');
+  document.getElementById('rsvpnote').classList.add('hidden');
+  document.getElementById('rsvp').onclick=()=>window.open(RSVP_URL,'_blank','noopener');
+}
+if(location.protocol==='https:'){
+  const b=document.getElementById('share');
+  b.classList.remove('hidden');
+  b.onclick=async()=>{
+    try{ if(navigator.share) await navigator.share({title:document.title,url:location.href}); else { await navigator.clipboard.writeText(location.href); b.textContent='Enlace copiado'; } }
+    catch(e){ if(e.name!=='AbortError') b.textContent='Copia el enlace desde tu navegador'; }
+  };
+}
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+if(!reduceMotion.matches) document.documentElement.classList.add('motion-ready');
+const sections=[...document.querySelectorAll('main section')];
+const items=[];
+sections.forEach((section,si)=>{
+  const wrap=section.querySelector('.wrap'); if(!wrap) return;
+  [...wrap.children].forEach((el,i)=>{
+    el.classList.add('motion-item');
+    if(i%3===1) el.classList.add(si%2?'from-left':'from-right');
+    el.style.setProperty('--delay',Math.min(i*65,260)+'ms');
+    items.push(el);
+  });
+});
+const progress=document.querySelector('.scroll-progress');
+const navStatus=document.getElementById('navStatus');
+const prevBtn=document.getElementById('prevSection');
+const nextBtn=document.getElementById('nextSection');
+let currentIndex=0, pendingIndex=null, navTimer;
+function clearPending(){pendingIndex=null;clearTimeout(navTimer)}
+window.addEventListener('wheel',clearPending,{passive:true});window.addEventListener('touchstart',clearPending,{passive:true});
+function goToSection(index){
+  index=Math.max(0,Math.min(sections.length-1,index));
+  pendingIndex=index;clearTimeout(navTimer);navTimer=setTimeout(()=>{pendingIndex=null;queueMotion()},1100);
+  sections[index].scrollIntoView({behavior:reduceMotion.matches?'auto':'smooth',block:'start'});
+}
+prevBtn.onclick=()=>goToSection((pendingIndex??currentIndex)-1);
+nextBtn.onclick=()=>goToSection((pendingIndex??currentIndex)+1);
+document.addEventListener('keydown',e=>{
+  if(!opened || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || e.target.closest('button,a,input,textarea,select,[contenteditable]')) return;
+  if(e.key==='ArrowDown' || e.key==='PageDown') { e.preventDefault(); goToSection((pendingIndex??currentIndex)+1); }
+  if(e.key==='ArrowUp' || e.key==='PageUp') { e.preventDefault(); goToSection((pendingIndex??currentIndex)-1); }
+});
+function updateCurrentSection(){
+  const vh=window.innerHeight;
+  let best=0, bestDist=1e9;
+  sections.forEach((section,i)=>{
+    const r=section.getBoundingClientRect();
+    const dist=Math.abs((r.top + r.height/2) - vh/2);
+    if(dist<bestDist){bestDist=dist; best=i;}
+  });
+  currentIndex=best;
+  if(pendingIndex===best)clearPending();
+  navStatus.textContent=(currentIndex+1)+' / '+sections.length;
+  prevBtn.disabled=currentIndex===0;
+  nextBtn.disabled=currentIndex===sections.length-1;
+  nextBtn.textContent=currentIndex===sections.length-1?'Fin ✓':'Siguiente →';
+}
+function renderMotion(){
+  queued=false;
+  if(!opened) return;
+  const vh=window.innerHeight;
+  const limit=document.documentElement.scrollHeight-vh;
+  progress.style.transform='scaleX('+Math.max(0,Math.min(1,limit>0?scrollY/limit:0))+')';
+  if(!reduceMotion.matches){
+    for(const item of items){
+      const r=item.getBoundingClientRect();
+      if(r.top<vh*.93 && r.bottom>0) item.classList.add('arrived');
+      else if(r.top>vh+90 || r.bottom<-90) item.classList.remove('arrived');
+    }
+    const heroImage=document.querySelector('.hero-photo');
+    const r=heroImage.getBoundingClientRect();
+    if(r.bottom>0 && r.top<vh){
+      const offset=Math.max(-22,Math.min(22,(vh/2-r.top-r.height/2)*.055));
+      heroImage.style.setProperty('--parallax',offset+'px');
+    }
+  }
+  updateCurrentSection();
+}
+function queueMotion(){ if(!queued){ queued=true; requestAnimationFrame(renderMotion); } }
+window.addEventListener('scroll',queueMotion,{passive:true});
+window.addEventListener('resize',queueMotion,{passive:true});
+</script>
+</body>
+</html>
